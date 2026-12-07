@@ -156,6 +156,7 @@ def load_posts():
             'hero': meta.get('hero', ''),
             'en_url': meta.get('en_url', ''),
             'featured': meta.get('featured', '').lower() == 'true',
+            'unlisted': meta.get('unlisted', '').lower() == 'true',
             'url': f'/blog/{slug}',
             'body': render_body(source),
         })
@@ -167,6 +168,8 @@ def load_posts():
     featured = [p for p in posts if p['featured']]
     if len(featured) > 1:
         die(f'more than one post marked featured: {", ".join(p["slug"] for p in featured)}')
+    if any(p['unlisted'] for p in featured):
+        die('an unlisted post cannot be featured')
     posts.sort(key=lambda p: (p['date'], p['slug']), reverse=True)
     return posts
 
@@ -218,7 +221,8 @@ def render_post(post, others):
                 DESCRIPTION=html.escape(meta_description(post)),
                 OG_IMAGE=urllib.parse.urljoin(BASE, post['hero']) if post['hero'] else DEFAULT_OG_IMAGE,
                 OG_URL=f'{BASE}{post["url"]}',
-                HEAD_LINKS=head_links(post['url'], post['en_url']),
+                HEAD_LINKS=('<meta name="robots" content="noindex"/>\n' if post['unlisted'] else '')
+                + head_links(post['url'], post['en_url']),
                 EN_URL=post['en_url'] or f'{EN_BASE}/blog',
                 COMPANY_URL='../../company.html',
                 CATEGORY=html.escape(post['category']),
@@ -288,11 +292,12 @@ def main():
     args = parser.parse_args()
 
     posts = load_posts()
-    outputs = {BLOG / 'index.html': render_index(posts),
-               SITEMAP: splice(SITEMAP, sitemap_entries(posts), indent='  '),
-               LLMS: splice(LLMS, llms_entries(posts))}
+    listed = [p for p in posts if not p['unlisted']]
+    outputs = {BLOG / 'index.html': render_index(listed),
+               SITEMAP: splice(SITEMAP, sitemap_entries(listed), indent='  '),
+               LLMS: splice(LLMS, llms_entries(listed))}
     for post in posts:
-        others = [p for p in posts if p is not post]
+        others = [p for p in listed if p is not post]
         outputs[BLOG / post['slug'] / 'index.html'] = render_post(post, others)
 
     stale = [p for p, text in outputs.items()

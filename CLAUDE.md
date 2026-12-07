@@ -136,8 +136,13 @@ description: 一文の要約   # meta description and the excerpt on listing car
 hero: https://…           # optional; a Webflow CDN URL or /blog/images/<slug>.png
 en_url: https://www.stablebuild.com/blog/<slug>   # omit for Japanese-original posts
 featured: true            # optional, one post max; defaults to the newest
+unlisted: true            # optional; published but reachable only by its URL
 ---
 ```
+
+`unlisted` is for a draft shared for review: the page is built and deployed with `noindex`,
+but left out of the listing, related posts, `sitemap.xml` and `llms.txt`. Delete the line
+to publish it. The repo is public, so the draft can still be read on GitHub.
 
 `slug` defaults to the filename — keep it identical to the English post's slug so the
 hreflang pair lines up. Omitting `en_url` marks the post Japanese-only: the language
