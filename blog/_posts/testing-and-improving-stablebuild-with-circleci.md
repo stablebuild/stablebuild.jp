@@ -4,7 +4,6 @@ date: 2026-12-07
 category: 記事
 description: StableBuild の CI を GitHub Actions から CircleCI に移行しました。テストを CI の設定から切り離していたため移行自体は数分で済み、途中で見つかった、CircleCI の環境でだけ表に出る Docker ミラーのバグも修正しました。CircleCI のウェビナー「詳解CircleCI #04」への登壇もあわせて紹介します。
 hero: /blog/images/testing-and-improving-stablebuild-with-circleci.png
-unlisted: true
 ---
 
 弊社 StableBuild の CI を、11月に GitHub Actions から [CircleCI](https://circleci.com/) に移行しました。この記事では、移行してみて気づいたことと、その途中で見つかったバグについて共有したいと思います。CI の移行を考えている方の参考になればうれしいです。
