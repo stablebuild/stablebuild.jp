@@ -35,13 +35,13 @@ en_url: https://www.stablebuild.com/blog/the-last-build-before-christmas
 
 ## 社外での活動
 
-9月には、認定済テクノロジーパートナーとして [SORACOM パートナースペースに加盟しました](/blog/stablebuild-is-now-a-soracom-technology-partner)。IoT は、設置後のデバイスが何年も使われ続けるため、過去のソフトウェアを同じ依存関係でビルドし直せることが特に重要になる分野です。
+9月には [SORACOM パートナースペースに加盟し](/blog/stablebuild-is-now-a-soracom-technology-partner)、[認定済テクノロジーパートナー](https://soracom.com/ja/news/20261210-certified-iot-partners)になりました。12月の[パートナー会](https://attendee.bizibl.tv/sessions/ser5QIQrekGA)では、ライトニングトーク（LT）で発表しました。IoT は、設置後のデバイスが何年も使われ続けるため、過去のソフトウェアを同じ依存関係でビルドし直せることが特に重要になる分野です。
 
 11月には、ビルドの再現性向上を推進する Reproducible Builds プロジェクトの「[Success Stories](https://reproducible-builds.org/success-stories/)」に、StableBuild を掲載いただきました。大変光栄に思います。
 
 同じく11月に、ベンチャーキャピタル Antler Japan のレジデンシープログラムに採択され、参加しました。感想は [note の記事](https://note.com/stablebuild/n/n2fd28ad9f764)にまとめています。スタートアップに取り組む方の参考になれば幸いです。
 
-登壇の機会もいただきました。11月には CircleCI のオンラインセミナー「詳解CircleCI」の[第3回](/blog/circleci-webinar-pin-dependencies-by-date)と[第4回](/blog/testing-and-improving-stablebuild-with-circleci)で、代表の木本が、依存関係を日付で固定する方法と、SBOM の活用方法を紹介しました。12月にはスウェーデン王立工科大学（KTH）の [Software Research Meetup](https://www.stablebuild.com/blog/stablebuild-at-the-kth-software-research-meetup) にオンラインで登壇し、何年分ものパッケージリポジトリの履歴を効率よく保存する方法など、StableBuild を支える技術についてお話ししました。
+このほか、登壇の機会もいただきました。11月には CircleCI のオンラインセミナー「詳解CircleCI」の[第3回](/blog/circleci-webinar-pin-dependencies-by-date)と[第4回](/blog/testing-and-improving-stablebuild-with-circleci)で、代表の木本が、依存関係を日付で固定する方法と、SBOM の活用方法を紹介しました。12月にはスウェーデン王立工科大学（KTH）の [Software Research Meetup](https://www.stablebuild.com/blog/stablebuild-at-the-kth-software-research-meetup) にオンラインで登壇し、何年分ものパッケージリポジトリの履歴を効率よく保存する方法など、StableBuild を支える技術についてお話ししました。
 
 ## 2027年に向けて
 
