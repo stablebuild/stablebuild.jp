@@ -5,6 +5,7 @@
 - `features/index.html` — Japanese features page (scraped from stablebuild.com/features, then customised)
 - `pricing/index.html` — Japanese pricing page (scraped from stablebuild.com/pricing, then customised)
 - `company.html` — Company profile page, Japan-only, exists only on stablebuild.jp
+- `security-policy.html` — 情報セキュリティ基本方針 for SECURITY ACTION 二つ星, Japan-only, linked from `company.html`
 - `blog/` — Japanese blog. Generated from Markdown, not hand-edited; see Blog below
 - `_config.yml` — Jekyll config whose only job is `exclude`: it keeps CLAUDE.md,
   `blog/build.py` and the blog sources in the repo but out of the published site
