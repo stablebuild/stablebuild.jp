@@ -56,6 +56,14 @@
   </url>
 
   <url>
+    <loc>https://stablebuild.jp/blog/eu-cyber-resilience-act-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://stablebuild.jp/blog/eu-cyber-resilience-act-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stablebuild.jp/blog/eu-cyber-resilience-act-guide"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
     <loc>https://stablebuild.jp/blog/the-last-build-before-christmas</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://stablebuild.jp/blog/the-last-build-before-christmas"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.stablebuild.com/blog/the-last-build-before-christmas"/>
